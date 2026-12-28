@@ -1,0 +1,1403 @@
+
+
+/* Lensa Warisan Colour Palette */
+
+:root {
+    --navy-blue: #0B2D50;
+    --gold: #D5A13E;
+    --sky-blue: #8CBBD1;
+    --cream: #FFF5E3;
+    --white: #FFFFFF;
+}
+
+/* General Website Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--navy-blue);
+}
+
+/* Website Header */
+
+.header {
+    width: 100%;
+    background-color: var(--navy-blue);
+}
+
+/* Header Banner Image */
+
+.header-image {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+}
+
+
+/* Website Navigation Bar */
+
+.navbar {
+    background-color: var(--navy-blue);
+    padding: 20px 30px;
+    border-bottom: 3px solid var(--gold);
+}
+
+
+
+/* Navigation Links */
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* Navigation Link Design */
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+/* Hover Effect */
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+/* Active Page */
+
+.nav-links a.active {
+    color: var(--gold);
+}
+
+/* Website Logo Section */
+
+.logo-section {
+    background-color: #FAF7F0;
+    text-align: center;
+    padding: 5px 20px;
+}
+
+/* Website Logo Image */
+
+.website-logo {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+
+/* Welcome Section */
+
+.welcome-section {
+    background-color: var(--cream);
+    text-align: center;
+    padding: 65px 25px;
+}
+
+/* Section Label */
+
+.section-label {
+    color: #A77920;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+/* Welcome Heading */
+
+.welcome-section h1 {
+    color: var(--navy-blue);
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* Gold Decorative Line */
+
+.gold-line {
+    width: 65px;
+    height: 3px;
+    background-color: var(--gold);
+    margin: 0 auto 25px;
+}
+
+/* Welcome Description */
+
+.welcome-description {
+    max-width: 800px;
+    margin: 0 auto 30px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--navy-blue);
+}
+
+/* Explore Collections Button */
+
+.explore-button {
+    display: inline-block;
+    background-color: var(--navy-blue);
+    color: var(--white);
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+/* Button Hover Effect */
+
+.explore-button:hover {
+    background-color: var(--gold);
+    color: var(--navy-blue);
+}
+
+/* Featured Cultural Collections */
+
+.collections-section {
+    background-color: var(--white);
+    padding: 65px 30px;
+    text-align: center;
+}
+
+.collections-section h2 {
+    color: var(--navy-blue);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.collections-description {
+    color: var(--navy-blue);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+/* Collection Grid Layout */
+
+.collections-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Collection Cards */
+
+.collection-card {
+    background-color: var(--cream);
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+/* Card Hover Effect */
+
+.collection-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Collection Images */
+
+.collection-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Card Content */
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    color: var(--navy-blue);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    color: var(--navy-blue);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.card-content a {
+    color: #946817;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.card-content a:hover {
+    text-decoration: underline;
+}
+
+/* Tablet Layout */
+
+@media screen and (max-width: 1100px) {
+    .collections-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Mobile Layout */
+
+@media screen and (max-width: 700px) {
+    .collections-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Small Mobile Layout */
+
+@media screen and (max-width: 450px) {
+    .collections-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Featured Online Exhibitions */
+
+.exhibitions-section {
+    background-color: var(--cream);
+    padding: 65px 30px;
+    text-align: center;
+}
+
+.exhibitions-section h2 {
+    color: var(--navy-blue);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.exhibitions-description {
+    color: var(--navy-blue);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+/* Exhibition Grid */
+
+.exhibitions-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto 35px;
+}
+
+/* Exhibition Cards */
+
+.exhibition-card {
+    background-color: var(--navy-blue);
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.exhibition-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Exhibition Images */
+
+.exhibition-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Exhibition Content */
+
+.exhibition-content {
+    padding: 25px;
+}
+
+.exhibition-category {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.exhibition-content h3 {
+    color: var(--white);
+    font-size: 23px;
+    margin: 15px 0;
+}
+
+.exhibition-content p {
+    color: var(--white);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.exhibition-content a {
+    color: var(--gold);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.exhibition-content a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Exhibition Layout */
+
+@media screen and (max-width: 900px) {
+    .exhibitions-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .exhibitions-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Heritage Highlights */
+
+.heritage-section {
+    background-color: var(--navy-blue);
+    color: var(--white);
+    text-align: center;
+    padding: 65px 30px;
+}
+
+.heritage-section .section-label {
+    color: var(--gold);
+}
+
+.heritage-section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.heritage-description {
+    color: var(--cream);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+/* Heritage Grid */
+
+.heritage-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Heritage Cards */
+
+.heritage-card {
+    border: 1px solid var(--gold);
+    border-radius: 8px;
+    padding: 35px 20px;
+    transition: background-color 0.3s;
+}
+
+.heritage-card:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Animated Numbers */
+
+.counter {
+    font-size: 60px;
+    font-weight: bold;
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.heritage-card h3 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.heritage-card p {
+    color: var(--cream);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Website Tagline */
+
+.heritage-tagline {
+    max-width: 1100px;
+    margin: 40px auto 0;
+    padding-top: 30px;
+    border-top: 1px solid var(--gold);
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: 26px;
+    font-style: italic;
+}
+
+/* Responsive Heritage Layout */
+
+@media screen and (max-width: 700px) {
+    .heritage-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .counter {
+        font-size: 45px;
+    }
+
+    .heritage-tagline {
+        font-size: 21px;
+    }
+}
+
+/* Website Footer */
+
+.footer {
+    background-color: var(--navy-blue);
+    color: var(--white);
+    border-top: 4px solid var(--gold);
+}
+
+/* Footer Layout */
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 55px 30px;
+}
+
+/* Footer Headings */
+
+.footer-column h2 {
+    color: var(--gold);
+    font-size: 25px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.footer-column h3 {
+    color: var(--gold);
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Footer Text */
+
+.footer-column p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.footer-tagline {
+    font-style: italic;
+    color: var(--gold);
+}
+
+/* Footer Navigation */
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column li {
+    margin-bottom: 12px;
+}
+
+.footer a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer a:hover {
+    color: var(--gold);
+}
+
+/* Academic Disclaimer */
+
+.footer-disclaimer {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 25px 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+}
+
+.footer-disclaimer h3 {
+    color: var(--gold);
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.footer-disclaimer p {
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.footer-disclaimer a {
+    text-decoration: underline;
+}
+
+/* Copyright Section */
+
+.footer-bottom {
+    background-color: #061F38;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer-bottom p:last-child {
+    color: var(--gold);
+}
+
+/* Back to Top Button */
+
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    background-color: var(--gold);
+    color: var(--navy-blue);
+    border: none;
+    border-radius: 50%;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s;
+}
+
+#backToTop:hover {
+    background-color: var(--sky-blue);
+}
+
+/* Responsive Footer */
+
+@media screen and (max-width: 700px) {
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+
+}
+
+/* ==================================
+   ABOUT US PAGE
+================================== */
+
+/* Internal Page Banner */
+
+.page-banner {
+    background-color: var(--navy-blue);
+    color: var(--white);
+    text-align: center;
+    padding: 60px 25px;
+}
+
+.page-banner .section-label {
+    color: var(--gold);
+}
+
+.page-banner h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.page-subtitle {
+    font-size: 17px;
+    color: var(--cream);
+    line-height: 1.8;
+}
+
+/* Breadcrumb Navigation */
+
+.breadcrumb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.breadcrumb a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.breadcrumb span {
+    color: var(--cream);
+}
+
+/* Our Story Section */
+
+.story-section {
+    background-color: var(--cream);
+    padding: 70px 30px;
+}
+
+.story-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Our Story Text */
+
+.story-content h2 {
+    color: var(--navy-blue);
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.story-content .gold-line {
+    margin: 0 0 25px;
+}
+
+.story-content p {
+    color: var(--navy-blue);
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.story-content .section-label {
+    color: #946817;
+    font-size: 13px;
+}
+
+/* Our Story Image */
+
+.story-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* Responsive About Us Page */
+
+@media screen and (max-width: 768px) {
+
+    .story-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .page-banner h1 {
+        font-size: 30px;
+    }
+
+    .story-content h2 {
+        font-size: 28px;
+    }
+
+    .story-image img {
+        height: 280px;
+    }
+
+}
+
+/* ==================================
+   VISION AND MISSION
+================================== */
+
+.purpose-section {
+    background-color: var(--white);
+    padding: 65px 30px;
+    text-align: center;
+}
+
+.purpose-section h2 {
+    color: var(--navy-blue);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Vision and Mission Grid */
+
+.purpose-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 40px auto 0;
+}
+
+/* Vision Card */
+
+.vision-card {
+    background-color: var(--cream);
+    color: var(--navy-blue);
+    padding: 45px 30px;
+    border-radius: 10px;
+    border-top: 4px solid var(--gold);
+}
+
+/* Mission Card */
+
+.mission-card {
+    background-color: var(--navy-blue);
+    color: var(--white);
+    padding: 45px 30px;
+    border-radius: 10px;
+    border-top: 4px solid var(--gold);
+}
+
+/* Vision and Mission Symbols */
+
+.purpose-icon {
+    font-size: 50px;
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.purpose-grid h3 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.mission-card h3 {
+    color: var(--gold);
+}
+
+.purpose-grid p {
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+
+/* ==================================
+   OUR OBJECTIVES
+================================== */
+
+.objectives-section {
+    background-color: var(--cream);
+    padding: 65px 30px;
+    text-align: center;
+}
+
+.objectives-section h2 {
+    color: var(--navy-blue);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Objectives Grid */
+
+.objectives-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto 0;
+}
+
+/* Objective Cards */
+
+.objective-card {
+    background-color: var(--white);
+    border-left: 4px solid var(--gold);
+    border-radius: 8px;
+    padding: 30px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s;
+}
+
+.objective-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Objective Numbers */
+
+.objective-number {
+    display: block;
+    color: var(--gold);
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.objective-card h3 {
+    color: var(--navy-blue);
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.objective-card p {
+    color: var(--navy-blue);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Responsive Layout */
+
+@media screen and (max-width: 700px) {
+
+    .purpose-grid,
+    .objectives-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .purpose-section,
+    .objectives-section {
+        padding: 45px 20px;
+    }
+
+}
+
+/* ==================================
+   PROPOSED AGENCY
+================================== */
+
+.agency-section {
+    background-color: var(--white);
+    padding: 65px 30px;
+    text-align: center;
+}
+
+.agency-section h2 {
+    color: var(--navy-blue);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Agency Layout */
+
+.agency-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    gap: 50px;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* Agency Logo */
+
+.agency-logo {
+    background-color: var(--cream);
+    padding: 35px;
+    border-radius: 10px;
+}
+
+.agency-logo img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+}
+
+/* Agency Information */
+
+.agency-content {
+    text-align: left;
+}
+
+.agency-content h3 {
+    color: var(--navy-blue);
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.agency-content p {
+    color: var(--navy-blue);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.agency-disclaimer {
+    max-width: 850px;
+    margin: 0 auto;
+    font-size: 13px;
+    font-style: italic;
+    line-height: 1.8;
+    color: #666666;
+}
+
+
+/* ==================================
+   MEET OUR TEAM
+================================== */
+
+.team-section {
+    background-color: var(--cream);
+    padding: 65px 30px;
+    text-align: center;
+}
+
+.team-section h2 {
+    color: var(--navy-blue);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.team-description {
+    max-width: 750px;
+    margin: 0 auto 40px;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Team Grid */
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Team Cards */
+
+.team-card {
+    background-color: var(--white);
+    padding: 35px 20px;
+    border-radius: 10px;
+    border-bottom: 4px solid var(--gold);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Circular Profile Images */
+
+.team-card img {
+    width: 170px;
+    max-width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--gold);
+    margin-bottom: 20px;
+}
+
+.team-card h3 {
+    color: var(--navy-blue);
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.team-card p {
+    color: #946817;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.team-course {
+    color: var(--navy-blue);
+    font-size: 15px;
+    letter-spacing: 2px;
+    margin-top: 35px;
+}
+
+
+/* Responsive Layout */
+
+@media screen and (max-width: 768px) {
+
+    .agency-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .agency-content {
+        text-align: center;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr;
+        max-width: 350px;
+    }
+
+    .agency-section,
+    .team-section {
+        padding: 45px 20px;
+    }
+
+}
+
+/* ==================================
+   DIGITAL COLLECTIONS PAGE
+================================== */
+
+/* Collection Introduction */
+
+.collection-intro {
+    background-color: var(--cream);
+    text-align: center;
+    padding: 65px 30px 40px;
+}
+
+.collection-intro h2 {
+    color: var(--navy-blue);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.collection-intro p:not(.section-label) {
+    max-width: 850px;
+    margin: 0 auto;
+    color: var(--navy-blue);
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* Responsive Introduction */
+
+@media screen and (max-width: 700px) {
+
+    .collection-intro {
+        padding: 45px 20px 30px;
+    }
+
+    .collection-intro h2 {
+        font-size: 26px;
+    }
+
+}
+
+/* Collection Category Menu */
+
+.category-menu {
+    text-align: center;
+    padding: 25px;
+    background-color: var(--cream);
+}
+
+.category-menu a {
+    display: inline-block;
+    background-color: var(--navy-blue);
+    color: white;
+    padding: 12px 25px;
+    margin: 5px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.category-menu a:hover {
+    background-color: var(--gold);
+    color: var(--navy-blue);
+}
+
+/* Heritage Collection */
+
+.heritage-collection {
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.heritage-collection h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* Attire Gallery */
+
+.attire-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.attire-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    border-bottom: 3px solid var(--gold);
+}
+
+.attire-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.attire-card h3 {
+    color: var(--navy-blue);
+    margin: 20px 10px 10px;
+}
+
+.attire-card p {
+    padding: 10px 20px 25px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Mobile Layout */
+
+@media screen and (max-width: 700px) {
+    .attire-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Exhibition Slideshow */
+
+.slideshow-section {
+    background-color: var(--cream);
+    padding: 20px 30px 60px;
+}
+
+.slideshow-container {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    background-color: var(--navy-blue);
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.slideshow-container img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.slideshow-container h3 {
+    color: white;
+    font-size: 24px;
+    margin: 20px;
+}
+
+.slideshow-container button {
+    background-color: var(--gold);
+    color: var(--navy-blue);
+    border: none;
+    padding: 12px 25px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.slideshow-container button:hover {
+    background-color: white;
+}
+
+/* Mobile Slideshow */
+
+@media screen and (max-width: 700px) {
+    .slideshow-container img {
+        height: 250px;
+    }
+}
+
+/* Exhibition Content */
+
+.exhibition-list {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.exhibition-list h2 {
+    margin-bottom: 20px;
+}
+
+.exhibition-item {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: var(--cream);
+}
+
+.exhibition-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.exhibition-item h3 {
+    margin: 15px 0;
+    color: var(--navy-blue);
+}
+
+.exhibition-item p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Services Page */
+
+.services-section {
+    background-color: var(--cream);
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.services-section h2 {
+    margin-bottom: 20px;
+}
+
+.services-section p {
+    line-height: 1.6;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.service-box {
+    background-color: white;
+    padding: 30px;
+    border: 1px solid var(--gold);
+    border-radius: 5px;
+}
+
+.service-box h3 {
+    margin-bottom: 15px;
+    color: var(--navy-blue);
+}
+
+.service-box p {
+    margin-bottom: 20px;
+}
+
+.service-box a {
+    color: var(--navy-blue);
+    font-weight: bold;
+}
+
+.service-box a:hover {
+    color: #946817;
+}
+
+/* Service Contact Section */
+
+.service-contact {
+    text-align: center;
+    background-color: white;
+    padding: 40px 20px;
+}
+
+.service-contact h2 {
+    margin-bottom: 15px;
+}
+
+.service-contact p {
+    margin-bottom: 20px;
+}
+
+/* Mobile Layout */
+
+@media screen and (max-width: 700px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Contact Information */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.contact-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+@media screen and (max-width: 700px) {
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Website Evaluation */
+
+.evaluation-section {
+    background-color: var(--cream);
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.evaluation-section h2 {
+    color: var(--navy-blue);
+    margin-bottom: 20px;
+}
+
+.evaluation-section p {
+    margin-bottom: 25px;
+}
+
+.evaluation-section iframe {
+    width: 100%;
+    max-width: 850px;
+    border: none;
+}

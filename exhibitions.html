@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Online Exhibitions | Lensa Warisan</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Website Logo -->
+
+    <div class="logo-section">
+
+        <a href="index.html">
+
+            <img src="lensalogo.png"
+                 alt="Lensa Warisan Logo"
+                 class="website-logo">
+
+        </a>
+
+    </div>
+
+    <!-- Navigation Bar -->
+
+    <nav class="navbar">
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="about.html">About Us</a></li>
+
+            <li>
+                <a href="collections.html">
+                    Digital Collections
+                </a>
+            </li>
+
+            <li>
+                <a href="exhibitions.html" class="active">
+                    Online Exhibitions
+                </a>
+            </li>
+
+            <li><a href="services.html">Services</a></li>
+
+            <li><a href="contact.html">Contact Us</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Page Banner -->
+
+    <header class="page-banner">
+
+        <p class="section-label">
+            HERITAGE THROUGH STORIES
+        </p>
+
+        <h1>Online Exhibitions</h1>
+
+        <div class="gold-line"></div>
+
+        <p class="page-subtitle">
+            Experience Malaysian heritage through
+            curated digital exhibitions.
+        </p>
+
+        <div class="breadcrumb">
+
+            <a href="index.html">Home</a>
+
+            <span>/</span>
+
+            <span aria-current="page">
+                Online Exhibitions
+            </span>
+
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+
+    <main>
+
+        <section class="collection-intro">
+
+            <p class="section-label">
+                CULTURE, FASHION AND IDENTITY
+            </p>
+
+            <h2>Discover Our Exhibitions</h2>
+
+            <div class="gold-line"></div>
+
+            <p>
+                Explore the stories behind Malaysian
+                traditional attire and textiles through
+                our online exhibitions. Discover how
+                cultural traditions, craftsmanship and
+                fashion connect the past with the present.
+            </p>
+
+        </section>
+
+<!-- Exhibition Slideshow -->
+
+<section class="slideshow-section">
+
+    <div class="slideshow-container">
+
+        <img id="slideImage"
+             src="threads.jpg"
+             alt="Threads of Heritage">
+
+        <h3 id="slideTitle">Threads of Heritage</h3>
+
+        <button onclick="previousSlide()">
+            &#10094; Previous
+        </button>
+
+        <button onclick="nextSlide()">
+            Next &#10095;
+        </button>
+
+    </div>
+
+</section>
+
+<!-- Exhibition Content -->
+
+<section class="exhibition-list">
+
+    <h2>Our Exhibitions</h2>
+
+    <div class="gold-line"></div>
+
+    <div class="exhibition-item" id="threads">
+
+        <img src="threads.jpg" alt="Threads of Heritage">
+
+        <h3>Threads of Heritage</h3>
+
+        <p>
+            This exhibition introduces traditional
+            Malaysian textiles such as batik, songket
+            and Pua Kumbu. It highlights the importance
+            of textile craftsmanship in preserving
+            Malaysian cultural heritage.
+        </p>
+
+    </div>
+
+    <div class="exhibition-item" id="tradition">
+
+        <img src="tradition.jpg" alt="Tradition Meets Today">
+
+        <h3>Tradition Meets Today</h3>
+
+        <p>
+            This exhibition explores how traditional
+            Malaysian attire is adapted into modern
+            fashion while maintaining its cultural
+            identity and traditional values.
+        </p>
+
+    </div>
+
+    <div class="exhibition-item" id="borneo">
+
+        <img src="borneo.jpg" alt="Colours of Borneo">
+
+        <h3>Colours of Borneo</h3>
+
+        <p>
+            This exhibition introduces the traditional
+            clothing, textiles and accessories of Sabah
+            and Sarawak. It celebrates the cultural
+            diversity of communities in Malaysian Borneo.
+        </p>
+
+    </div>
+
+</section>
+
+    </main>
+    <!-- Website Footer -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Website Information -->
+
+        <div class="footer-column">
+
+            <h2>LENSA WARISAN</h2>
+
+            <p class="footer-tagline">
+                Tradition Never Goes Out of Style.
+            </p>
+
+            <p>
+                A digital heritage platform dedicated to preserving and celebrating Malaysian traditional attire and textile heritage.
+            </p>
+
+        </div>
+
+    <!-- Back to Top Button -->
+
+    <button id="backToTop"
+            title="Back to Top"
+            aria-label="Back to top">
+
+        &uarr;
+
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
