@@ -1401,3 +1401,62 @@ body {
     max-width: 850px;
     border: none;
 }
+/* Heritage Video Gallery */
+
+.video-section {
+    background-color: var(--cream);
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.video-section h2 {
+    color: var(--navy-blue);
+    margin-bottom: 20px;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.video-card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 5px;
+    border-bottom: 3px solid var(--gold);
+}
+
+.video-card iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+}
+
+.video-card h3 {
+    color: var(--navy-blue);
+    margin: 15px 0;
+}
+
+.video-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.video-card a {
+    color: var(--navy-blue);
+    font-size: 14px;
+}
+
+/* Mobile Layout */
+
+@media screen and (max-width: 700px) {
+
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
