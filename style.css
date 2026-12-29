@@ -1451,13 +1451,9 @@ body {
     color: var(--navy-blue);
     font-size: 14px;
 }
-
-/* Mobile Layout */
-
 @media screen and (max-width: 700px) {
-
     .video-grid {
         grid-template-columns: 1fr;
     }
-
 }
+
